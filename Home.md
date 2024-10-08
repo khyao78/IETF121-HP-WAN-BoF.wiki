@@ -21,7 +21,7 @@ https://datatracker.ietf.org/doc/draft-zhao-tsvwg-odes-gap-analysis/
 
 https://datatracker.ietf.org/doc/draft-xiong-rtgwg-use-cases-hp-wan/
 
-hthttps://datatracker.ietf.org/doc/draft-xiong-rtgwg-requirements-hp-wan/
+https://datatracker.ietf.org/doc/draft-xiong-rtgwg-requirements-hp-wan/
 
 https://www.ietf.org/proceedings/120/slides/slides-120-hotrfc-sessa-09-high-performance-wide-area-networks-hp-wan-00.pdf
 
