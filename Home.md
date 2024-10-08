@@ -7,6 +7,7 @@ https://datatracker.ietf.org/meeting/121/agenda
 More background information about HP-WAN BoF are in the datatracker homepage and BoF request:
 
 https://datatracker.ietf.org/wg/hpwan/about/
+
 https://datatracker.ietf.org/doc/bofreq-huang-hp-wan/
 
 More useful matierials and I-Ds are(still being added):
