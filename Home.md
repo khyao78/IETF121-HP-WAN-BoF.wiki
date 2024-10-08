@@ -25,6 +25,8 @@ https://datatracker.ietf.org/doc/draft-xiong-rtgwg-requirements-hp-wan/
 
 https://www.ietf.org/proceedings/120/slides/slides-120-hotrfc-sessa-09-high-performance-wide-area-networks-hp-wan-00.pdf
 
+https://datatracker.ietf.org/doc/draft-huang-rtgwg-wan-lossless-uc/
+
 HP-WAN meeting agenda:
 TBD
   
