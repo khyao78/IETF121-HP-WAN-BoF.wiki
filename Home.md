@@ -11,12 +11,18 @@ https://datatracker.ietf.org/doc/bofreq-huang-hp-wan/
 
 More useful matierials and I-Ds are(still being added):
 
-https://datatracker.ietf.org/doc/draft-kcrh-state-of-art-hp-wan
-https://datatracker.ietf.org/doc/html/draft-xiong-uc-problem-req-hp-wan-00
+https://datatracker.ietf.org/doc/draft-kcrh-state-of-art-hp-wan/
+
+https://datatracker.ietf.org/doc/html/draft-xiong-uc-problem-req-hp-wan-00/
+
 https://datatracker.ietf.org/doc/draft-du-tsvwg-odes-problem-statement/
+
 https://datatracker.ietf.org/doc/draft-zhao-tsvwg-odes-gap-analysis/
-https://datatracker.ietf.org/doc/draft-xiong-rtgwg-use-cases-hp-wan
-https://datatracker.ietf.org/doc/draft-xiong-rtgwg-requirements-hp-wan/
+
+https://datatracker.ietf.org/doc/draft-xiong-rtgwg-use-cases-hp-wan/
+
+hthttps://datatracker.ietf.org/doc/draft-xiong-rtgwg-requirements-hp-wan/
+
 https://www.ietf.org/proceedings/120/slides/slides-120-hotrfc-sessa-09-high-performance-wide-area-networks-hp-wan-00.pdf
 
 HP-WAN meeting agenda:
